@@ -12,6 +12,13 @@ const allLustNoteStories = [
   ...(typeof hindiStories !== "undefined" && Array.isArray(hindiStories) ? hindiStories : [])
 ];
 
+function detectCurrentLanguage() {
+  const pathLower = window.location.pathname.toLowerCase();
+  if (pathLower.includes("/hindi/")) return "hindi";
+  if (pathLower.includes("/english/")) return "english";
+  return "telugu";
+}
+
 function getStoryTags(story) {
   const list = [];
   if (story.category) list.push(String(story.category).toLowerCase().trim());
@@ -77,15 +84,26 @@ function unlockStory() {
 }
 
 /* ---------------------------------------------------------
-   2. MOBILE NAVBAR MENU (Language-Aware)
+   2. MOBILE NAVBAR MENU (Language-Aware: Telugu / Hindi / English)
 --------------------------------------------------------- */
 function initMobileMenu() {
   const menuBtn = document.querySelector('button[aria-label="Menu"]');
   if (!menuBtn) return;
 
-  const isHindi = window.location.pathname.toLowerCase().includes("/hindi/");
-  const homeUrl = isHindi ? "/hindi/hindi-stories-home-page.html" : "/index.html";
-  const catUrl = isHindi ? "/hindi/hindi-category-list.html" : "/telugu/telugu-category-list.html";
+  const detectedLang = detectCurrentLanguage();
+  const homeUrl =
+    detectedLang === "hindi"
+      ? "/hindi/hindi-stories-home-page.html"
+      : detectedLang === "english"
+      ? "/english/english-stories-home-page.html"
+      : "/index.html";
+
+  const catUrl =
+    detectedLang === "hindi"
+      ? "/hindi/hindi-category-list.html"
+      : detectedLang === "english"
+      ? "/english/english-category-list.html"
+      : "/telugu/telugu-category-list.html";
 
   menuBtn.addEventListener("click", () => {
     const existing = document.getElementById("mobileMenu");
@@ -312,7 +330,7 @@ function initCategoryPageGrid() {
     return;
   }
 
-  const pageLang = (container.getAttribute("data-lang") || "telugu").toLowerCase().trim();
+  const pageLang = (container.getAttribute("data-lang") || detectCurrentLanguage()).toLowerCase().trim();
   const storiesPerPage = parseInt(container.getAttribute("data-per-page"), 10) || 6;
 
   let activeChip = "all";
@@ -353,7 +371,7 @@ function initCategoryPageGrid() {
     container.innerHTML = "";
 
     if (list.length === 0) {
-      container.innerHTML = `<p class="col-span-2 text-center text-gray-400 py-6">Is category mein nayi stories jald hi upload hongi 🔥</p>`;
+      container.innerHTML = `<p class="col-span-2 text-center text-gray-400 py-6">New stories coming soon 🔥</p>`;
       updatePagination(0);
       return;
     }
@@ -442,7 +460,7 @@ function initRelatedStories() {
 
   const pageLang = current && current.language
     ? String(current.language).toLowerCase().trim()
-    : (cleanPath.includes("/hindi/") ? "hindi" : "telugu");
+    : detectCurrentLanguage();
 
   const validStories = allLustNoteStories.filter(s =>
     (!current || s.link !== current.link) &&
@@ -498,7 +516,7 @@ function initCategoryAccordions() {
   const accordions = document.querySelectorAll(".cat-accordion");
   if (accordions.length === 0 || allLustNoteStories.length === 0) return;
 
-  const defaultLang = window.location.pathname.toLowerCase().includes("/hindi/") ? "hindi" : "telugu";
+  const defaultLang = detectCurrentLanguage();
 
   accordions.forEach(acc => {
     const catKey = acc.getAttribute("data-cat");
@@ -551,3 +569,4 @@ document.addEventListener("DOMContentLoaded", () => {
   initRelatedStories();
   initCategoryAccordions();
 });
+   
