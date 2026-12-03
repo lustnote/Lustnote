@@ -26,6 +26,11 @@ function matchesAnyTag(story, targetTags) {
   return targetTags.some(t => sTags.includes(String(t).toLowerCase().trim()));
 }
 
+function matchesLang(story, targetLang) {
+  if (!targetLang) return true;
+  return String(story.language || "").toLowerCase().includes(targetLang.toLowerCase().trim());
+}
+
 /* ---------------------------------------------------------
    1. ADSTERRA SMARTLINK + TRACKING
 --------------------------------------------------------- */
@@ -72,11 +77,15 @@ function unlockStory() {
 }
 
 /* ---------------------------------------------------------
-   2. MOBILE NAVBAR MENU
+   2. MOBILE NAVBAR MENU (Language-Aware)
 --------------------------------------------------------- */
 function initMobileMenu() {
   const menuBtn = document.querySelector('button[aria-label="Menu"]');
   if (!menuBtn) return;
+
+  const isHindi = window.location.pathname.toLowerCase().includes("/hindi/");
+  const homeUrl = isHindi ? "/hindi/hindi-stories-home-page.html" : "/index.html";
+  const catUrl = isHindi ? "/hindi/hindi-category-list.html" : "/telugu/telugu-category-list.html";
 
   menuBtn.addEventListener("click", () => {
     const existing = document.getElementById("mobileMenu");
@@ -96,9 +105,9 @@ function initMobileMenu() {
             <button onclick="closeMenu()">✖</button>
           </div>
           <div class="flex flex-col gap-4 text-lg">
-            <a href="/index.html">Home</a>
+            <a href="${homeUrl}">Home</a>
             <a href="/languages.html">Languages</a>
-            <a href="/telugu/telugu-category-list.html">Categories</a>
+            <a href="${catUrl}">Categories</a>
             <a href="/about.html">About</a>
             <a href="/contactus.html">Contact Us</a>
             <a href="/P&p.html">Privacy Policy</a>
@@ -292,7 +301,6 @@ function initCategoryPageGrid() {
   const container = document.getElementById("storiesContainer");
   if (!container || allLustNoteStories.length === 0) return;
 
-  // Reads tags from data-tags attribute OR window.PAGE_TAGS array
   const attrTags = container.getAttribute("data-tags");
   let pageTags = [];
 
@@ -315,7 +323,7 @@ function initCategoryPageGrid() {
     const targetTags = activeChip === "all" ? pageTags : [activeChip];
     return allLustNoteStories
       .filter(s =>
-        s.language && s.language.toLowerCase().includes(pageLang) &&
+        matchesLang(s, pageLang) &&
         !getStoryTags(s).includes("category-hub") &&
         matchesAnyTag(s, targetTags)
       )
@@ -345,7 +353,7 @@ function initCategoryPageGrid() {
     container.innerHTML = "";
 
     if (list.length === 0) {
-      container.innerHTML = `<p class="col-span-2 text-center text-gray-400 py-6">Ee tag lo stories soon upload avthayi mawa 🔥</p>`;
+      container.innerHTML = `<p class="col-span-2 text-center text-gray-400 py-6">Is category mein nayi stories jald hi upload hongi 🔥</p>`;
       updatePagination(0);
       return;
     }
@@ -420,7 +428,7 @@ function initCategoryPageGrid() {
 }
 
 /* ---------------------------------------------------------
-   6. AUTO RELATED STORIES (Same Category First, Then Tags)
+   6. AUTO RELATED STORIES (Strict Same Language + Category)
 --------------------------------------------------------- */
 function initRelatedStories() {
   const container = document.getElementById("relatedStories");
@@ -432,22 +440,25 @@ function initRelatedStories() {
     return sLink && (cleanPath === sLink || cleanPath.endsWith(sLink));
   }) || null;
 
+  const pageLang = current && current.language
+    ? String(current.language).toLowerCase().trim()
+    : (cleanPath.includes("/hindi/") ? "hindi" : "telugu");
+
   const validStories = allLustNoteStories.filter(s =>
     (!current || s.link !== current.link) &&
-    !getStoryTags(s).includes("category-hub")
+    !getStoryTags(s).includes("category-hub") &&
+    matchesLang(s, pageLang)
   );
 
   let selected = [];
 
   if (current) {
-    // 1. First Priority: Exact same category (e.g., pinni-koduku)
     const sameCategory = validStories
       .filter(s => (s.category || "").toLowerCase() === (current.category || "").toLowerCase())
       .sort(() => 0.5 - Math.random());
 
     selected = sameCategory.slice(0, 4);
 
-    // 2. Second Priority: If fewer than 4 in same category, fill with matching tags
     if (selected.length < 4) {
       const currentTags = getStoryTags(current);
       const tagMatches = validStories
@@ -457,12 +468,11 @@ function initRelatedStories() {
     }
   }
 
-  // 3. Fallback: Latest Telugu stories
-  if (selected.length === 0) {
-    selected = validStories
-      .filter(s => s.language && s.language.toLowerCase().includes("telugu"))
-      .sort(() => 0.5 - Math.random())
-      .slice(0, 4);
+  if (selected.length < 4) {
+    const langFillers = validStories
+      .filter(s => !selected.includes(s))
+      .sort(() => 0.5 - Math.random());
+    selected = selected.concat(langFillers.slice(0, 4 - selected.length));
   }
 
   container.innerHTML = "";
@@ -472,7 +482,7 @@ function initRelatedStories() {
     card.href = window.location.origin + cleanLink;
     card.className = "group glass rounded-2xl p-5 transition-all hover:-translate-y-1 hover:border-primary/40 block";
     card.innerHTML = `
-      <div class="text-xs text-primary font-semibold mb-1">${(s.category || "TELUGU").toUpperCase()}</div>
+      <div class="text-xs text-primary font-semibold mb-1">${(s.category || pageLang).toUpperCase()}</div>
       <h3 class="font-display text-lg text-foreground group-hover:text-primary transition-colors">${s.title}</h3>
       <p class="text-xs text-muted-foreground mt-1">${s.date || "2026"}</p>
     `;
@@ -481,22 +491,25 @@ function initRelatedStories() {
   });
 }
 
-
 /* ---------------------------------------------------------
-   7. ACCORDION CATEGORY DROPDOWNS
+   7. ACCORDION CATEGORY DROPDOWNS (Strict Language Lock)
 --------------------------------------------------------- */
 function initCategoryAccordions() {
   const accordions = document.querySelectorAll(".cat-accordion");
   if (accordions.length === 0 || allLustNoteStories.length === 0) return;
 
+  const defaultLang = window.location.pathname.toLowerCase().includes("/hindi/") ? "hindi" : "telugu";
+
   accordions.forEach(acc => {
     const catKey = acc.getAttribute("data-cat");
+    const accLang = (acc.getAttribute("data-lang") || defaultLang).toLowerCase().trim();
     const slot = acc.querySelector(".cat-stories-slot");
     if (!slot || !catKey) return;
 
     const matches = allLustNoteStories
       .filter(s =>
         !getStoryTags(s).includes("category-hub") &&
+        matchesLang(s, accLang) &&
         matchesAnyTag(s, [catKey])
       )
       .sort((a, b) => new Date(b.date || "2026-01-01") - new Date(a.date || "2026-01-01"))
