@@ -538,5 +538,30 @@ const stories = [
     tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
     language: "telugu",
     date: "2026-08-10"
-  }
+  },
+
+    {
+    id: 55,
+    title: "Pinni inka thana friend Teju tho secret dengulata – Part 1",
+    desc: "Village lo unna Latha pinni inka thana college friend Teju (Akhila) tho Naveen chesina secret romance & hardcore experience Part 1.",
+    link: "/telugu/pinni-koduku/pinni-and-valla-frnd-part1.html",
+    category: "pinni-koduku",
+    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "aunty", "relative aunty", "lesbian", "lesbian friends"],
+    language: "telugu",
+    date: "2026-12-03"
+    },
+
+    {
+    id: 56,
+    title: "Pinni inka thana friend Akhila tho sexplay – Part 2",
+    desc: "Teju nijamaina peru Akhila ani telisaka start ayina park romance, vodka night foreplay, inka Vijayawada hotel room lo jarigina wild climax Part 2.",
+    link: "/telugu/pinni-koduku/pinni-and-valla-frnd-part2.html",
+    category: "pinni-koduku",
+    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "aunty", "relative aunty", "friends wife"],
+    language: "telugu",
+    date: "2026-12-03"
+    }
+  
+  
+  
 ];
