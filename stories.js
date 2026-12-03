@@ -546,7 +546,7 @@ const stories = [
     desc: "Village lo unna Latha pinni inka thana college friend Teju (Akhila) tho Naveen chesina secret romance & hardcore experience Part 1.",
     link: "/telugu/pinni-koduku/pinni-and-valla-frnd-part1.html",
     category: "pinni-koduku",
-    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "aunty", "relative aunty", "lesbian", "lesbian friends"],
+    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "relative", "threesome"],
     language: "telugu",
     date: "2026-12-03"
     },
@@ -557,7 +557,7 @@ const stories = [
     desc: "Teju nijamaina peru Akhila ani telisaka start ayina park romance, vodka night foreplay, inka Vijayawada hotel room lo jarigina wild climax Part 2.",
     link: "/telugu/pinni-koduku/pinni-and-valla-frnd-part2.html",
     category: "pinni-koduku",
-    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "aunty", "relative aunty", "friends wife"],
+    tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "relative", "threesome"],
     language: "telugu",
     date: "2026-12-03"
     }
