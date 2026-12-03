@@ -572,18 +572,9 @@ const stories = [
     language: "hindi",
     date: "2025-12-22"
   },
+  
   {
     id: 58,
-    title: "Tanvi madam chudai hindi story 2",
-    desc: "corporate company tanvi madam chudai.",
-    link: "/hindi/tanvi-madam-hindi-story2.html",
-    category: "aunty",
-    tags: ["aunty", "hindi", "madam", "office"],
-    language: "hindi",
-    date: "2026-04-15"
-  },
-  {
-    id: 59,
     title: "Saale Di Unsatisfied Wife – Ramneek Ki Secret Chudai",
     desc: "Sangroor ke Jaspreet aur uske saale ki nayi dulhan Ramneek ki secret chat, Patiala salwar romance aur 2 ghante ki hardcore chudai.",
     link: "/hindi/bhabhi/saale-di-unsatisfied-wife.html",
@@ -591,9 +582,28 @@ const stories = [
     tags: ["bhabhi", "hindi", "punjabi", "friends wife", "saale ki biwi"],
     language: "hindi",
     date: "2026-12-03"
+  },
+
+  {
+    id:59,
+    title: "When the Paying Guest Became More Than a Tenant to My Restless Aunt",
+    desc: "Alone in her Pune flat while her husband works in Dubai, 38-year-old Aunt Sneha finds her nights growing unbearable after her 22-year-old paying guest Arnav moves in...",
+    link: "/english/aunty/paying-guest-aunt.html",
+    category: "Aunty",
+    language: "english",
+    tags: ["aunty", "mature", "affair", "english"],
+    date: "2026-12-04"
+  },
+
+  {
+    id:60,
+    title: "Friend’s Hot Mom Gets Fully Satisfied",
+    desc: "When his friend Vicky leaves town for college and both houses fall empty, 25-year-old Rahul discovers a bold, unexpected side to his neighbor Shobha Auntie...",
+    link: "/english/aunty/friends-hot-mom.html",
+    category: "Aunty",
+    language: "english",
+    tags: ["aunty", "neighbor", "mature", "english"],
+    date: "2026-12-04",
   }
-  
-  
-  
   
 ];
