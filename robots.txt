@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://lustnote.online/sitemap.xml
+Sitemap: https://lustnote.online/hindi-sitemap.xml
+Sitemap: https://lustnote.online/english-sitemap.xml
