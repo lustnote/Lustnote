@@ -92,6 +92,15 @@
       transform: translateY(10px); transition: all 0.6s ease;
     }
     .hidden-story.show { max-height: 25000px; opacity: 1; transform: translateY(0); }
+
+    .cat-dropdown {
+  max-height: 0; overflow: hidden; opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.3s ease;
+}
+.cat-accordion.open .cat-dropdown { max-height: 650px; opacity: 1; margin-top: 14px; }
+.cat-accordion.open .cat-chevron { transform: rotate(180deg); }
+    
+  
   </style>
 
   <script>
@@ -360,6 +369,146 @@
         <h2 class="font-display text-2xl font-semibold mb-5">Related Hot Stories 🔥</h2>
         <div id="relatedStories" class="grid sm:grid-cols-2 gap-4"></div>
       </section>
+
+            <!-- EXPLORE CATEGORIES ACCORDION (Handled by /app.js) -->
+      <section class="mt-14">
+        <div class="mb-5">
+          <p class="text-xs uppercase tracking-[0.18em] text-primary font-semibold">Browse Categories</p>
+          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-semibold tracking-tight">Explore All Telugu Categories 🔥</h2>
+          <p class="text-xs text-muted-foreground mt-1">Tap any category below to preview top 3 stories 👇</p>
+        </div>
+
+        <div class="space-y-4">
+          <!-- PINNI KODUKU -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="pinni koduku">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/pini-koduku-cat.webp" alt="Pinni Koduku Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Pinni Koduku</span>
+                  <h3 class="font-display text-lg text-foreground">Pinni Koduku &amp; Pakkinti Pinni 🤫</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview 3 stories</p>
+                </div>
+              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/pini-koduku-cat.html" onclick="openWithSmartlink(event, '/telugu/pini-koduku-cat.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Read More Pinni Koduku Stories →
+              </a>
+            </div>
+          </div>
+
+          <!-- AUNTY -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="aunty">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/aunty-cat.webp" alt="Aunty Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Aunty</span>
+                  <h3 class="font-display text-lg text-foreground">Explore Aunty Stories 🔥</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview 3 stories</p>
+                </div>
+              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/telugu-aunty-category.html" onclick="openWithSmartlink(event, '/telugu/telugu-aunty-category.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Read More Aunty Stories →
+              </a>
+            </div>
+          </div>
+
+          <!-- VADHINA -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="vadhina">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/vadhina-cat.webp" alt="Vadhina Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Vadhina</span>
+                  <h3 class="font-display text-lg text-foreground">Vadhina Maridhi Stories 🔥</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview 3 stories</p>
+                </div>
+              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/vadhinacat.html" onclick="openWithSmartlink(event, '/telugu/vadhinacat.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Read More Vadhina Stories →
+              </a>
+            </div>
+          </div>
+
+          <!-- AKKA THAMUDU -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="akka">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/akka-cat.webp" alt="Akka Thamudu Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Akka Thamudu</span>
+                  <h3 class="font-display text-lg text-foreground">Akka Thamudu Secret Relations 😈</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview 3 stories</p>
+                </div>
+              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/telugu-akka-thamudu-category.html" onclick="openWithSmartlink(event, '/telugu/telugu-akka-thamudu-category.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Read More Akka Thamudu Stories →
+              </a>
+            </div>
+          </div>
+
+          <!-- GIRLFRIEND -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="girlfriend">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/gf-cat.webp" alt="Girlfriend Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Girlfriend</span>
+                  <h3 class="font-display text-lg text-foreground">Hot Girlfriend Stories 😏</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview 3 stories</p>
+                </div>
+              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/gf-category.html" onclick="openWithSmartlink(event, '/telugu/gf-category.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Read More Girlfriend Stories →
+              </a>
+            </div>
+          </div>
+
+          <!-- VIEW ALL CATEGORIES BUTTON -->
+          <a href="/telugu/telugu-category-list.html"
+             class="block text-center rounded-2xl border border-primary/40 bg-white/5 hover:bg-primary/20 py-3.5 text-xs font-bold uppercase tracking-wider text-primary transition">
+            View All 9+ Telugu Categories →
+          </a>
+        </div>
+      </section>
+      
+
+      
     </main>
 
     <footer class="border-t border-border mt-20">
