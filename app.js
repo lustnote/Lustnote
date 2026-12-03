@@ -420,8 +420,7 @@ function initCategoryPageGrid() {
 }
 
 /* ---------------------------------------------------------
-/* ---------------------------------------------------------
-   6. AUTO RELATED STORIES (Story Pages - With Fallback)
+   6. AUTO RELATED STORIES (Same Category First, Then Tags)
 --------------------------------------------------------- */
 function initRelatedStories() {
   const container = document.getElementById("relatedStories");
@@ -438,21 +437,33 @@ function initRelatedStories() {
     !getStoryTags(s).includes("category-hub")
   );
 
-  let filtered = [];
+  let selected = [];
+
   if (current) {
-    const currentTags = getStoryTags(current);
-    filtered = validStories.filter(s => matchesAnyTag(s, currentTags));
+    // 1. First Priority: Exact same category (e.g., pinni-koduku)
+    const sameCategory = validStories
+      .filter(s => (s.category || "").toLowerCase() === (current.category || "").toLowerCase())
+      .sort(() => 0.5 - Math.random());
+
+    selected = sameCategory.slice(0, 4);
+
+    // 2. Second Priority: If fewer than 4 in same category, fill with matching tags
+    if (selected.length < 4) {
+      const currentTags = getStoryTags(current);
+      const tagMatches = validStories
+        .filter(s => !selected.includes(s) && matchesAnyTag(s, currentTags))
+        .sort(() => 0.5 - Math.random());
+      selected = selected.concat(tagMatches.slice(0, 4 - selected.length));
+    }
   }
 
-  // Fallback: if no tag match or story not yet in stories.js, show latest Telugu stories
-  if (filtered.length === 0) {
-    filtered = validStories.filter(s =>
-      s.language && s.language.toLowerCase().includes("telugu")
-    );
+  // 3. Fallback: Latest Telugu stories
+  if (selected.length === 0) {
+    selected = validStories
+      .filter(s => s.language && s.language.toLowerCase().includes("telugu"))
+      .sort(() => 0.5 - Math.random())
+      .slice(0, 4);
   }
-
-  filtered.sort(() => 0.5 - Math.random());
-  const selected = filtered.slice(0, 4);
 
   container.innerHTML = "";
   selected.forEach(s => {
@@ -469,6 +480,7 @@ function initRelatedStories() {
     container.appendChild(card);
   });
 }
+
 
 /* ---------------------------------------------------------
    7. ACCORDION CATEGORY DROPDOWNS
