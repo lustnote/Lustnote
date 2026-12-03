@@ -420,22 +420,36 @@ function initCategoryPageGrid() {
 }
 
 /* ---------------------------------------------------------
-   6. AUTO RELATED STORIES (Story Pages)
+/* ---------------------------------------------------------
+   6. AUTO RELATED STORIES (Story Pages - With Fallback)
 --------------------------------------------------------- */
 function initRelatedStories() {
   const container = document.getElementById("relatedStories");
   if (!container || allLustNoteStories.length === 0) return;
 
-  const currentPath = window.location.pathname;
-  const current = allLustNoteStories.find(s => currentPath.includes(s.link)) || null;
-  if (!current) return;
+  const cleanPath = window.location.pathname.replace(/\.html$/, "").toLowerCase();
+  const current = allLustNoteStories.find(s => {
+    const sLink = String(s.link || "").replace(/\.html$/, "").toLowerCase();
+    return sLink && (cleanPath === sLink || cleanPath.endsWith(sLink));
+  }) || null;
 
-  const currentTags = getStoryTags(current);
-  const filtered = allLustNoteStories.filter(s =>
-    s.link !== current.link &&
-    !getStoryTags(s).includes("category-hub") &&
-    matchesAnyTag(s, currentTags)
+  const validStories = allLustNoteStories.filter(s =>
+    (!current || s.link !== current.link) &&
+    !getStoryTags(s).includes("category-hub")
   );
+
+  let filtered = [];
+  if (current) {
+    const currentTags = getStoryTags(current);
+    filtered = validStories.filter(s => matchesAnyTag(s, currentTags));
+  }
+
+  // Fallback: if no tag match or story not yet in stories.js, show latest Telugu stories
+  if (filtered.length === 0) {
+    filtered = validStories.filter(s =>
+      s.language && s.language.toLowerCase().includes("telugu")
+    );
+  }
 
   filtered.sort(() => 0.5 - Math.random());
   const selected = filtered.slice(0, 4);
@@ -444,11 +458,11 @@ function initRelatedStories() {
   selected.forEach(s => {
     const cleanLink = s.link.startsWith("/") ? s.link : "/" + s.link;
     const card = document.createElement("a");
-    card.href = cleanLink;
-    card.className = "group glass rounded-2xl p-5 transition-all hover:-translate-y-1";
+    card.href = window.location.origin + cleanLink;
+    card.className = "group glass rounded-2xl p-5 transition-all hover:-translate-y-1 hover:border-primary/40 block";
     card.innerHTML = `
-      <div class="text-xs text-primary mb-1">${(s.category || "").toUpperCase()}</div>
-      <h3 class="font-display text-lg">${s.title}</h3>
+      <div class="text-xs text-primary font-semibold mb-1">${(s.category || "TELUGU").toUpperCase()}</div>
+      <h3 class="font-display text-lg text-foreground group-hover:text-primary transition-colors">${s.title}</h3>
       <p class="text-xs text-muted-foreground mt-1">${s.date || "2026"}</p>
     `;
     card.onclick = e => openChapter(e, window.location.origin + cleanLink);
