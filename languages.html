@@ -19,6 +19,7 @@
   <meta name="description" content="Choose your preferred language to explore LustNote stories. Read exclusive Telugu, Hindi and English 18+ stories free.">
   <meta name="keywords" content="lustnote, telugu sex stories, hindi sex stories, english erotic stories, telugu adult stories, hindi adult stories, multilingual stories, lustnote languages">
   <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="LustNote">
 
@@ -49,6 +50,13 @@
     #searchResults { list-style: none; padding: 0; margin-top: 10px; }
     .result-item { background: #111827; padding: 12px; margin-bottom: 8px; border-radius: 12px; }
     .category-tag { font-size: 11px; color: #aaa; margin-top: 4px; }
+
+    .cat-dropdown {
+      max-height: 0; overflow: hidden; opacity: 0;
+      transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.3s ease;
+    }
+    .cat-accordion.open .cat-dropdown { max-height: 650px; opacity: 1; margin-top: 14px; }
+    .cat-accordion.open .cat-chevron { transform: rotate(180deg); }
   </style>
 
   <script>
@@ -154,7 +162,7 @@
             </div>
           </a>
 
-          <!-- English (LIVE!) -->
+          <!-- English -->
           <a href="/english/english-stories-home-page.html"
              class="group glass rounded-2xl p-6 border border-primary/30 hover:border-primary hover:shadow-elevated transition-all hover:-translate-y-1 flex flex-col justify-between">
             <div>
@@ -180,58 +188,86 @@
         <div id="container-5933e4eade18c9a57fc614e24ba20ebc"></div>
       </div>
 
-      <!-- QUICK CATEGORY HUBS -->
+      <!-- LANGUAGE STORY PREVIEWS (Handled by /app.js with strict data-lang lock) -->
       <section class="mt-12">
         <div class="mb-5">
-          <p class="text-xs uppercase tracking-[0.18em] text-primary font-semibold">Direct Access</p>
-          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-semibold tracking-tight">Browse Language Hubs 🔥</h2>
+          <p class="text-xs uppercase tracking-[0.18em] text-primary font-semibold">Instant Preview</p>
+          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-semibold tracking-tight">Preview Top Stories By Language 🔥</h2>
+          <p class="text-xs text-muted-foreground mt-1">Tap any language below to preview latest stories without mixing 👇</p>
         </div>
 
-        <div class="grid sm:grid-cols-3 gap-4">
-          <!-- TELUGU -->
-          <a href="/telugu/telugu-category-list.html" onclick="openChapter(event, '/telugu/telugu-category-list.html')"
-             class="group glass rounded-2xl p-5 transition-all hover:-translate-y-1 hover:border-primary/40">
-            <div class="flex items-start gap-3.5">
-              <div class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
-                <img src="/telugu/telugu-cat-imgs/aunty-cat.webp" alt="Telugu Categories" class="h-10 w-10 object-cover rounded-lg">
+        <div class="space-y-4">
+          <!-- TELUGU PREVIEW -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="telugu" data-lang="telugu">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/aunty-cat.webp" alt="Telugu Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Telugu</span>
+                  <h3 class="font-display text-lg text-foreground">Latest Telugu Stories 🔥</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview top 3 Telugu stories</p>
+                </div>
               </div>
-              <div class="min-w-0">
-                <span class="inline-block text-[10px] uppercase tracking-wider text-primary font-semibold mb-1">Telugu</span>
-                <h3 class="font-display text-base leading-snug text-foreground group-hover:text-primary transition-colors">Telugu Categories 🔥</h3>
-                <p class="mt-1 text-xs text-muted-foreground">9+ Categories</p>
-              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/telugu/telugu-category-list.html" onclick="openWithSmartlink(event, '/telugu/telugu-category-list.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Browse All Telugu Categories →
+              </a>
             </div>
-          </a>
+          </div>
 
-          <!-- HINDI -->
-          <a href="/hindi/hindi-category-list.html" onclick="openChapter(event, '/hindi/hindi-category-list.html')"
-             class="group glass rounded-2xl p-5 transition-all hover:-translate-y-1 hover:border-primary/40">
-            <div class="flex items-start gap-3.5">
-              <div class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
-                <img src="/telugu/telugu-cat-imgs/gf-cat.webp" alt="Hindi Categories" class="h-10 w-10 object-cover rounded-lg">
+          <!-- HINDI PREVIEW -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="hindi" data-lang="hindi">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/gf-cat.webp" alt="Hindi Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">Hindi</span>
+                  <h3 class="font-display text-lg text-foreground">Latest Hindi &amp; Punjabi Stories 🔥</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview top 3 Hindi stories</p>
+                </div>
               </div>
-              <div class="min-w-0">
-                <span class="inline-block text-[10px] uppercase tracking-wider text-primary font-semibold mb-1">Hindi</span>
-                <h3 class="font-display text-base leading-snug text-foreground group-hover:text-primary transition-colors">Hindi Categories 🔥</h3>
-                <p class="mt-1 text-xs text-muted-foreground">Bhabhi &amp; Aunty</p>
-              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/hindi/hindi-category-list.html" onclick="openWithSmartlink(event, '/hindi/hindi-category-list.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Browse All Hindi Categories →
+              </a>
             </div>
-          </a>
+          </div>
 
-          <!-- ENGLISH -->
-          <a href="/english/english-category-list.html" onclick="openChapter(event, '/english/english-category-list.html')"
-             class="group glass rounded-2xl p-5 transition-all hover:-translate-y-1 hover:border-primary/40">
-            <div class="flex items-start gap-3.5">
-              <div class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
-                <img src="/telugu/telugu-cat-imgs/vadhina-cat.webp" alt="English Categories" class="h-10 w-10 object-cover rounded-lg">
+          <!-- ENGLISH PREVIEW -->
+          <div class="cat-accordion glass rounded-2xl p-5" data-cat="english" data-lang="english">
+            <button type="button" onclick="toggleCategoryAccordion(this)" class="w-full flex items-center justify-between gap-4 text-left">
+              <div class="flex items-center gap-4">
+                <div class="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-primary shadow-glow overflow-hidden">
+                  <img src="/telugu/telugu-cat-imgs/vadhina-cat.webp" alt="English Stories" class="h-12 w-12 object-cover rounded-lg">
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-primary font-semibold">English</span>
+                  <h3 class="font-display text-lg text-foreground">Latest English Erotic Stories 🔥</h3>
+                  <p class="text-xs text-muted-foreground">Tap to preview top 3 English stories</p>
+                </div>
               </div>
-              <div class="min-w-0">
-                <span class="inline-block text-[10px] uppercase tracking-wider text-primary font-semibold mb-1">English</span>
-                <h3 class="font-display text-base leading-snug text-foreground group-hover:text-primary transition-colors">English Categories 🔥</h3>
-                <p class="mt-1 text-xs text-muted-foreground">Desi &amp; Global</p>
-              </div>
+              <span class="cat-chevron text-primary text-sm transition-transform duration-300">▼</span>
+            </button>
+            <div class="cat-dropdown border-t border-white/10 pt-3">
+              <div class="cat-stories-slot space-y-2"></div>
+              <a href="/english/english-category-list.html" onclick="openWithSmartlink(event, '/english/english-category-list.html')"
+                 class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow">
+                Browse All English Categories →
+              </a>
             </div>
-          </a>
+          </div>
         </div>
       </section>
     </main>
@@ -267,7 +303,7 @@
     </footer>
   </div>
 
-  <!-- Master Database & Engine -->
+  <!-- Master Database & Engine (Zero inline JS!) -->
   <script src="/stories.js"></script>
   <script src="/app.js"></script>
 
