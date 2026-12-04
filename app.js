@@ -569,4 +569,25 @@ document.addEventListener("DOMContentLoaded", () => {
   initRelatedStories();
   initCategoryAccordions();
 });
+
+
+// Universal Category SEO Description Expand/Collapse
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-seo-toggle]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.getAttribute("data-seo-toggle");
+      const box = document.getElementById(targetId);
+      if (!box) return;
+      const isExpanded = box.classList.toggle("expanded");
+      if (isExpanded) {
+        box.style.maxHeight = box.scrollHeight + "px";
+        btn.textContent = btn.getAttribute("data-less-text") || "Show Less ▲";
+      } else {
+        box.style.maxHeight = "3.4em";
+        btn.textContent = btn.getAttribute("data-more-text") || "Read More ▼";
+      }
+    });
+  });
+});
+
    
