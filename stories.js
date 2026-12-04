@@ -626,7 +626,19 @@ const stories = [
     tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
     language: "hindi",
     date: "2026-12-05"
+    },
+  
+    {
+    id: 63,
+    title: "Dost Ki Biwi Ko Patta Ke Choda – Part 3",
+    desc: "Bengaluru flat mein Kirti aur Ankur ki rozana mulaqatein aur Deepak ki house party ke baad late-night twist ki Hindi Bhabhi sex story.",
+    link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part3.html",
+    category: "bhabhi",
+    tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
+    language: "hindi",
+    date: "2026-12-05"
     }
+  
   
   
 ];
