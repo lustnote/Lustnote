@@ -615,6 +615,18 @@ const stories = [
   tags: ["bhabhi", "hindi", "punjabi", "friends wife"],
   desc: "Bangalore mein dost Deepak ki khoobsurat biwi Kirti ke saath flat shifting, late-night romance aur secret chudai ki Hindi Bhabhi kahani.",
   date: "2026-12-04"
-}
+},
+
+    {
+    id: 62,
+    title: "Dost Ki Biwi Ko Patta Ke Choda – Part 2",
+    desc: "Naye flat mein Kirti ke saath wild kissing, Deepak ke ghar lautne ke baad late-night chat aur agle din bedroom mein full climax ki Hindi Bhabhi sex story.",
+    link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part2.html",
+    category: "bhabhi",
+    tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
+    language: "hindi",
+    date: "2026-12-05"
+    }
+  
   
 ];
