@@ -637,6 +637,17 @@ const stories = [
     tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
     language: "hindi",
     date: "2026-12-05"
+    },
+
+    {
+    id: 64,
+    title: "Office Overtime with the New Lady Manager Who Looked at Me Differently",
+    desc: "My name is Pardhu Solanki. I am twenty-six years old and work as a senior executive in the brand strategy team in Pune—until late-night overtime inside our new Head of Brand Strategy’s glass cabin changed everything.",
+    link: "/english/office/overtime-with-lady-manager.html",
+    language: "english",
+    category: "office",
+    tag: ["office", "aunty"],
+    date: "2026-12-05"
     }
   
   
