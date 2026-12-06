@@ -136,6 +136,7 @@ const stories = [
     language: "telugu",
     date: "2026-04-10"
   },
+  
   {
     id: 14,
     title: "Panimanishi tho na life story part 1",
@@ -146,11 +147,12 @@ const stories = [
     language: "telugu",
     date: "2026-04-11"
   },
+  
   {
     id: 15,
     title: "Panimanishi tho na life story part 2",
     desc: "hello prnds mundhu naa part 1 story chadhivaru anukuntuna ledha miku koncham confusion untadhi kani story lo sex mathram mamoluga ledhu asalu sex antey ellane undali..",
-    link: "/telugu/panimanishistory1part2.html",
+    link: "/telugu/panimanishi/panimanishi-tho-na-life-story-part2.html",
     category: "panimanishi",
     tags: ["telugu maid", "panimanishi", "panimanishi ammai", "panimanishi aunty"],
     language: "telugu",
