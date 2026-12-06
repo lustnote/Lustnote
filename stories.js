@@ -80,16 +80,18 @@ const stories = [
     language: "telugu",
     date: "2026-03-22"
   },
+  
   {
     id: 9,
     title: "friend valla mummy tho sex",
     desc: "naa friend gadi mummy ni dengina",
-    link: "/telugu/friendvallamummy.html",
+    link: "/telugu/aunty/friendvallamummy.html",
     category: "aunty",
-    tags: ["aunty", "pakkinti aunty", "relative aunty", "pinni koduku", "koduku pinni"],
+    tags: ["aunty", "pakkinti aunty", "relative aunty", "friend amma"],
     language: "telugu",
     date: "2026-03-30"
   },
+  
   {
     id: 10,
     title: "US velina bava intlo unde akka tho dengulata",
