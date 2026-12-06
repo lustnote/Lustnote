@@ -220,9 +220,9 @@ const stories = [
     id: 22,
     title: "Insta lo parichayam ayina aunty tho dengudu.",
     desc: "Online lo conenct ayina married lady tho ela parichayam perigindi. Memu iddaram entha baga close ayyi ela enjoy chesamo ee telugu sex katha.",
-    link: "/telugu/insta-aunty-telugu.html",
+    link: "/telugu/aunty/insta-aunty-telugu.html",
     category: "aunty",
-    tags: ["aunty", "pakkinti aunty", "relative aunty"],
+    tags: ["aunty", "instagram aunty", "online aunty"],
     language: "telugu",
     date: "2026-04-16"
   },
