@@ -290,7 +290,7 @@ const stories = [
     id: 29,
     title: "vadhina Ni Secret Ga Dengi Kadupu Chesa",
     desc: "Ee Telugu Kama katha actual ga ma friend vadi vadinato chesina story. Vadu nato share chesinapudu first nammaledu kani tarvata real ga chusanu apudu namanu.",
-    link: "/telugu/vadhina-telugu-story-4.html",
+    link: "/telugu/vadhina/vadhinani-secret-ga-dengi-kadupu-chesa.html.html",
     category: "vadhina",
     tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
     language: "telugu",
