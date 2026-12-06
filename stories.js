@@ -3,7 +3,7 @@ const stories = [
     id: 1,
     title: "Pakkinti aunty puku pagala dengina roju",
     desc: "naa pakkkintk aunty puku pagala dengina story.",
-    link: "/telugu/story1.html",
+    link: "/telugu/aunty/pakkinti-aunty-oka-night-out.html",
     category: "aunty",
     tags: ["pakkinti aunty", "aunty", "relative aunty", "pakkinti pinni"],
     language: "telugu",
