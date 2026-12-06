@@ -124,7 +124,7 @@ const stories = [
     id: 13,
     title: "sruthi vadhina intiki pilichi denginchukuntundi part 1",
     desc: "ma vadhina nanu intiki pilichi yella denginchukuntundi anedhi ee story part 1",
-    link: "/telugu/vadhinastory2.html",
+    link: "/telugu/vadhina/sruthi-vadhina-intiki-pilichi-dengichukundi-part1.html",
     category: "vadhina",
     tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
     language: "telugu",
