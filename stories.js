@@ -262,7 +262,7 @@ const stories = [
     id: 26,
     title: "Temple lo chusina aunty tho sexy friendship.",
     desc: "Nenu appudappudu gudiki velthunta. Akkada nenu chusina aunty tho friendship chesi valla intlo tanatho ela sex chesano ee story lo chadavandi.",
-    link: "/telugu/temple-aunty-telugu.html",
+    link: "/telugu/aunty/temple-aunty-telugu.html",
     category: "aunty",
     tags: ["aunty", "pakkinti aunty", "relative aunty"],
     language: "telugu",
