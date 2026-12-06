@@ -100,16 +100,18 @@ const stories = [
     language: "telugu",
     date: "2026-04-05"
   },
+  
   {
     id: 11,
     title: "vadhina tho naa tholi anubhavam",
     desc: "ma anna valla wife naa vadhina tho naa tholi sex anubhavam",
-    link: "/telugu/vadhinastory1.html",
+    link: "/telugu/vadhina/vadhina-tho-naa-tholi-anubhavam.html",
     category: "vadhina",
-    tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
+    tags: ["vadhina maridhi", "relatives vadhina"],
     language: "telugu",
     date: "2026-04-09"
   },
+  
   {
     id: 12,
     title: "telugu vadhina categories",
