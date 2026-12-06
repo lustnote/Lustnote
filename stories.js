@@ -54,9 +54,9 @@ const stories = [
     id: 6,
     title: "gym lo parichayam ayina aunty",
     desc: "gym lo parichayam ayina aunty ni dengi dengi vadhila",
-    link: "/telugu/gymaunty.html",
+    link: "/telugu/aunty/gymaunty.html",
     category: "aunty",
-    tags: ["aunty", "pakkinti aunty", "relative aunty"],
+    tags: ["aunty", "pakkinti aunty", "relative aunty", "gym"],
     language: "telugu",
     date: "2026-03-22"
   },
