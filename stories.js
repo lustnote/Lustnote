@@ -210,7 +210,7 @@ const stories = [
     id: 21,
     title: "Marwadi aunty tho marchipoleni Anubhuti.",
     desc: "Online lo parchiyam ayina marwadi aunty tho offline lo ela enjoy chesa anedi ee story. Adi eni twists ki daari teesindo chadivi telusukondi.",
-    link: "/telugu/marwadi-aunty-telugu-story-part1.html",
+    link: "/telugu/aunty/marwadi-aunty-telugu-story-part1.html",
     category: "aunty",
     tags: ["aunty", "pakkinti aunty", "relative aunty"],
     language: "telugu",
