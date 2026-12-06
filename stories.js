@@ -158,9 +158,9 @@ const stories = [
     id: 16,
     title: "unsatisfied room owner aunty",
     desc: "naa room owner aunty nee dengi satisfy chesa read full story.",
-    link: "/telugu/roomownerauntystory1.html",
+    link: "/telugu/aunty/roomownerauntystory1.html",
     category: "aunty",
-    tags: ["aunty", "pakkinti aunty", "relative aunty", "pakkinti pinni"],
+    tags: ["aunty", "pakkinti aunty", "relative aunty", "owner aunty"],
     language: "telugu",
     date: "2026-04-12"
   },
