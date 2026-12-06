@@ -168,7 +168,7 @@ const stories = [
     id: 17,
     title: "Hyderabad Asma aunty ni kasiteera dengaanu",
     desc: "tholam bangaaram, Story loki vaste Asma Hyderabad married girl. 30 28 32, chamanchi rangu but looking good. Ela ayina Muslim girl dengali anna na korika teerindi.",
-    link: "/telugu/hydasmastory1.html",
+    link: "/telugu/aunty/hydasmastory1.html",
     category: "aunty",
     tags: ["aunty", "pakkinti aunty", "relative aunty"],
     language: "telugu",
