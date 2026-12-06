@@ -140,7 +140,7 @@ const stories = [
     id: 14,
     title: "Panimanishi tho na life story part 1",
     desc: "Apudu ma amma ki 37 years housewife. Ame chala telaga inka andam ga untundi. Nenu amma chala close vala ame chala sarlu na mundhu part 1",
-    link: "/telugu/panimanishistory1part1.html",
+    link: "/telugu/panimanishi/panimanishi-tho-na-life-story-part1.html",
     category: "panimanishi",
     tags: ["telugu maid", "panimanishi", "panimanishi ammai", "panimanishi aunty"],
     language: "telugu",
