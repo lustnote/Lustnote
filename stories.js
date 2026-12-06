@@ -240,7 +240,7 @@ const stories = [
     id: 24,
     title: "Omegle lo married aunty tho parichayam.",
     desc: "Dating sites lo aunty tho wild ga webcam sex chesanu. Iddaram full kasi tho nude ga video call chesthu okarini okaram kasi ga satisfy cheskunnam.",
-    link: "/telugu/omegle-married-telugu-aunty.html",
+    link: "/telugu/aunty/omegle-married-telugu-aunty.html",
     category: "aunty",
     tags: ["aunty", "relative aunty", "pakkinti aunty"],
     language: "telugu",
