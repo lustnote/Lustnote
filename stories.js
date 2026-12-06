@@ -36,7 +36,7 @@ const stories = [
     id: 4,
     title: "sruthi akka tho sankrathi",
     desc: "naa akka peru sruthi sankrathi festival lo kukala dengina dhanini",
-    link: "/telugu/story4-telugu-akka-thamudu.html",
+    link: "/telugu/akka-thamudu/sruthi-akka-tho-sankrathi-sex-anubhavam.html",
     category: "akka",
     tags: ["akka thamudu", "anna chelli", "relatives thamudu", "relatives akka", "cousins"],
     language: "telugu",
