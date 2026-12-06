@@ -1,30 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <url><loc>https://lustnote.online/</loc></url>
+  <!-- Core Pages -->
+  <url>
+    <loc>https://lustnote.online/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/languages.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://lustnote.online/contactus.html</loc></url>
   <url><loc>https://lustnote.online/about.html</loc></url>
   <url><loc>https://lustnote.online/P&amp;p.html</loc></url>
   <url><loc>https://lustnote.online/l-terms.html</loc></url>
-  <url><loc>https://lustnote.online/languages.html</loc></url>
 
   <!-- Categories -->
   <url><loc>https://lustnote.online/Cat/category.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/telugu-aunty-category.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/telugu-category-list.html</loc></url>
+  <url>
+    <loc>https://lustnote.online/telugu/telugu-category-list.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/telugu/telugu-aunty-category.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/telugu/vadhinacat.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/telugu/telugu-akka-thamudu-category.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
   <url><loc>https://lustnote.online/telugu/gf-category.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/vadhinacat.html</loc></url>
   <url><loc>https://lustnote.online/telugu/lesbian-cat.html</loc></url>
   <url><loc>https://lustnote.online/telugu/panimanishicatlist.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/telugu-akka-thamudu-category.html</loc></url>
 
-  
   <!-- Telugu Aunty Stories -->
+  <url>
+    <loc>https://lustnote.online/telugu/aunty/stranger-aunty-telugu-story.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
   <url><loc>https://lustnote.online/telugu/gymaunty.html</loc></url>
   <url><loc>https://lustnote.online/telugu/friendvallamummy.html</loc></url>
   <url><loc>https://lustnote.online/telugu/roomownerauntystory1.html</loc></url>
   <url><loc>https://lustnote.online/telugu/hydasmastory1.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/aunty/stranger-aunty-telugu-story.html</loc></url>
   <url><loc>https://lustnote.online/telugu/marwadi-aunty-telugu-story-part1.html</loc></url>
   <url><loc>https://lustnote.online/telugu/insta-aunty-telugu.html</loc></url>
   <url><loc>https://lustnote.online/telugu/omegle-married-telugu-aunty.html</loc></url>
@@ -55,6 +85,21 @@
   <url><loc>https://lustnote.online/telugu/panimanishi/maid-tho-kama-kreeda.html</loc></url>
 
   <!-- Telugu Vadhina Stories -->
+  <url>
+    <loc>https://lustnote.online/telugu/vadhina/sruthi-vadhina-intiki-pilichi-dengichukundi-part1.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/telugu/vadhina/sruthi-vadhina-intiki-pilichi-dengichukundi-part2.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://lustnote.online/telugu/vadhina/swathi-vadhina-telugu-story-part1.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
   <url><loc>https://lustnote.online/telugu/vadhina/vadhina-maridhi-love-to-marriage.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina-story-telugu.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina-telugu-story-4.html</loc></url>
@@ -62,8 +107,6 @@
   <url><loc>https://lustnote.online/telugu/vadhina/vadhina-tho-hyd-lo-naa-story-part2.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina/vadhina-tho-hyd-lo-naa-story-part3.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhinastory1.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/vadhinastory2.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/swathi-vadhina-telugu-story-part1.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina/vadhina-bday-sex.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina/bhanu-vadhinani-balamga-denga.html</loc></url>
   <url><loc>https://lustnote.online/telugu/vadhina/vadhina-puku-dhula-thirchina-maridhi.html</loc></url>
@@ -75,8 +118,12 @@
   <url><loc>https://lustnote.online/telugu/lesbian-telugu-story-2.html</loc></url>
 
   <!-- Telugu Akka Thamudu Stories -->
+  <url>
+    <loc>https://lustnote.online/telugu/akka-thamudu/akkathamudustory2.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+  </url>
   <url><loc>https://lustnote.online/telugu/akka-thamudu/pakkinti-akka-tho-srungaram.html</loc></url>
-  <url><loc>https://lustnote.online/telugu/akka-thamudu/akkathamudustory2.html</loc></url>
   <url><loc>https://lustnote.online/telugu/story4-telugu-akka-thamudu.html</loc></url>
   <url><loc>https://lustnote.online/telugu/akka-thamudu/akka-tho-thamudu-oka-rathri.html</loc></url>
 
