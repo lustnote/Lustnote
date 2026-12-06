@@ -651,7 +651,19 @@ const stories = [
     category: "office",
     tag: ["office", "aunty"],
     date: "2026-12-05"
-    }
+    },
+
+    {
+    id: 65,
+    title: "Sruthi Vadhina Intiki Pilichi Dengichukundi – Part 2 | Telugu Latest Vadhina Maridhi Sex Stories 2026",
+    desc: "First part ki continuation — Sruthi vadhina cheppina real reason & 2 days flat lo jarigina full Telugu Vadhina Maridhi story Part 2.",
+    link: "/telugu/vadhina/sruthi-vadhina-intiki-pilichi-dengichukundi-part2.html",
+    language: "Telugu",
+    category: "Vadhina",
+    tag: ["vadhina", "relatives vadhina"],
+    date: "2026-12-06"
+  }
+  
   
   
   
