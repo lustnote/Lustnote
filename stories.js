@@ -230,7 +230,7 @@ const stories = [
     id: 23,
     title: "Vadhina gudda seal open chesanu.",
     desc: "Vadina puku dengina tarvatha, kasi ga malli dengichukotaki vachindi. Ee sari oil posi puku tho patu virgin gudda ni ela dengano chadavandi.",
-    link: "/telugu/vadhina-story-telugu.html",
+    link: "/telugu/vadhina/vadhina-story-telugu.html",
     category: "vadhina",
     tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
     language: "telugu",
