@@ -94,7 +94,7 @@ const stories = [
     id: 10,
     title: "US velina bava intlo unde akka tho dengulata",
     desc: "maa bava US ki job kosam veladu ma intlone unde akka nenu sex cheskunam",
-    link: "/telugu/akkathamudustory2.html",
+    link: "/telugu/akka-thamudu/akkathamudustory2.html",
     category: "akka",
     tags: ["akka thamudu", "anna chelli", "relatives thamudu", "relatives akka", "cousins"],
     language: "telugu",
