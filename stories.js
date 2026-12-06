@@ -62,16 +62,18 @@ const stories = [
     language: "telugu",
     date: "2026-03-22"
   },
+  
   {
     id: 7,
     title: "vineetha girl friend tho having fun",
     desc: "Vineetha girl friend tho having fun part 1",
-    link: "/telugu/telugu-stories/vineethagf.html",
+    link: "/telugu/girlfriend/vineetha-gf-tho-sex-chat-part1.html",
     category: "girlfriend",
     tags: ["gf bf", "girlfriend", "teenagers"],
     language: "telugu",
     date: "2026-03-22"
   },
+  
   {
     id: 8,
     title: "telugu aunty categories",
