@@ -14,17 +14,18 @@ const stories = [
     id: 2,
     title: "nenu na girl friend part 1",
     desc: "nenu na girl friend tho chesina wild sex part 1",
-    link: "/telugu/story2-telugu.html",
+    link: "/telugu/girlfriend/nenu-na-girlfriend-wild-sex-part1.html",
     category: "girlfriend",
     tags: ["gf bf", "girlfriend", "teenagers"],
     language: "telugu",
     date: "2025-12-17"
   },
+  
   {
     id: 3,
     title: "nenu na girl friend part 2",
     desc: "nenu na girl friend tho chesi wild sex part 2",
-    link: "/telugu/story3.html",
+    link: "/telugu/girlfriend/nenu-na-girlfriend-wild-sex-part2.html",
     category: "girlfriend",
     tags: ["gf bf", "girlfriend", "teenagers"],
     language: "telugu",
