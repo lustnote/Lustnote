@@ -250,7 +250,7 @@ const stories = [
     id: 25,
     title: "Medical Shop Aunty Story Telugu Part 1.",
     desc: "Ma area lo unde kathi lanti Kosalya aunty ni entha kasi ga denga. Tana birthday roju ela surprise chesi night antha degano ee katha lo rasa..",
-    link: "/telugu/medical-shop-aunty.html",
+    link: "/telugu/aunty/medical-shop-aunty.html",
     category: "aunty",
     tags: ["aunty", "pakkinti aunty", "relative aunty"],
     language: "telugu",
