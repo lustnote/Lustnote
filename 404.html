@@ -11,12 +11,62 @@
   <meta name="robots" content="noindex, follow">
   <meta name="author" content="LustNote">
 
-  <!-- Auto-fix old /Lustnote/ URLs immediately -->
+  <!-- Auto-fix old /Lustnote/ URLs and known 404 paths immediately -->
   <script>
-    if (/^\/Lustnote\//i.test(window.location.pathname)) {
-      const cleanPath = window.location.pathname.replace(/^\/Lustnote/i, "");
-      window.location.replace("https://lustnote.online" + cleanPath + window.location.search + window.location.hash);
-    }
+    (function () {
+      let p = window.location.pathname || "/";
+      if (/^\/Lustnote\//i.test(p)) {
+        p = p.replace(/^\/Lustnote/i, "") || "/";
+      }
+      const lower = p.toLowerCase();
+
+      const EXACT_REDIRECTS = {
+        "/hindi/hindi-gf-category.html": "/hindi/hindi-category-list.html",
+        "/languages.html": "/languages.html",
+        "/cat/cetagory.html": "/telugu/telugu-category-list.html",
+        "/hindi-category.html": "/hindi/hindi-category-list.html",
+        "/telugu/insta-aunty-telugu.html": "/telugu/aunty/insta-aunty-telugu.html",
+        "/telugu/index.html": "/telugu/telugu-index.html",
+        "/telugu/pinni-koduku-cat.html": "/telugu/pinni-koduku/pinni-koduku-cat.html",
+        "/telugu/telugu/telugu-category-list.html": "/telugu/telugu-category-list.html",
+        "/telugu/friends-wife-cat.html": "/telugu/vadhinacat.html",
+        "/telugu/contactus.html": "/contactus.html",
+        "/hindi/hindi/tanvi-madam-hindi-story2.html": "/hindi/tanvi-madam-hindi-story2.html",
+        "/telugu/telugu/telugu-akka-thamudu-category.html": "/telugu/telugu-akka-thamudu-category.html",
+        "/p&p.html": "/P&p.html",
+        "/telugu/vadhin/vadhina-tho-hyd-lo-naa-story-part2.html": "/telugu/vadhina/vadhina-tho-hyd-lo-naa-story-part2.html",
+        "/aunty/story4.html": "/telugu/telugu-aunty-category.html",
+        "/telugu/gay/gay-cat.html": "/telugu/telugu-category-list.html",
+        "/telugu/about.html": "/about.html",
+        "/telugu/telugu-stories-home-page.html": "/telugu/telugu-index.html",
+        "/hindi/story1.html": "/hindi/hindi-story1.html",
+        "/english/": "/english/english-stories-home-page.html",
+        "/english": "/english/english-stories-home-page.html",
+        "/telugu/gymaunty.html": "/telugu/aunty/gymaunty.html",
+        "/telugu/story1.html": "/telugu/aunty/pakkinti-aunty-oka-night-out.html",
+        "/telugu/story2-telugu.html": "/telugu/girlfriend/nenu-na-girlfriend-wild-sex-part1.html",
+        "/telugu/story3.html": "/telugu/girlfriend/nenu-na-girlfriend-wild-sex-part2.html",
+        "/telugu/story4-telugu-akka-thamudu.html": "/telugu/akka-thamudu/sruthi-akka-tho-sankrathi-sex-anubhavam.html",
+        "/telugu/temple-aunty-telugu.html": "/telugu/aunty/temple-aunty-telugu.html",
+        "/telugu/lesbian-telugu-story-1.html": "/telugu/lesbian/lesbian-sex-chesthunte-vachina-boyfriend-part1.html",
+        "/telugu/lesbian-telugu-story-2.html": "/telugu/lesbian/lesbian-sex-chesthunte-vachina-boyfriend-part2.html",
+        "/telugu/panimanishistory1part1.html": "/telugu/panimanishi/panimanishi-tho-na-life-story-part1.html",
+        "/telugu/panimanishistory1part2.html": "/telugu/panimanishi/panimanishi-tho-na-life-story-part2.html",
+        "/telugu/telugu-stories/vineethagf.html": "/telugu/girlfriend/vineetha-gf-tho-sex-chat-part1.html",
+        "/telugu/vadhina-telugu-story-4.html": "/telugu/vadhina/vadhinani-secret-ga-dengi-kadupu-chesa.html",
+        "/telugu/vadhina-story-telugu.html": "/telugu/vadhina/vadhina-story-telugu.html",
+        "/telugu/medical-shop-aunty.html": "/telugu/aunty/medical-shop-aunty.html"
+      };
+
+      let target = EXACT_REDIRECTS[lower] || null;
+      if (!target && lower !== p) {
+        target = p;
+      }
+
+      if (target && target !== window.location.pathname) {
+        window.location.replace("https://lustnote.online" + target + window.location.search + window.location.hash);
+      }
+    })();
   </script>
 
   <!-- Google tag (gtag.js) -->
@@ -36,7 +86,6 @@
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="/updatedcss.css">
-  <link rel="stylesheet" href="/styles.css">
 
   <script>
     window.addEventListener("load", function () {
@@ -326,7 +375,12 @@
           <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeMenu()"></div>
           <div class="absolute top-0 left-0 w-full bg-background border-b border-white/10 p-6 animate-fade-up">
             <div class="flex justify-between items-center mb-6">
-              <h2 class="text-lg font-semibold">LustNote</h2>
+              <h2 class="text-lg font-semibold">
+                <span class="inline-flex items-center gap-2">
+                  <span class="h-7 w-7 rounded-lg bg-gradient-primary shadow-glow inline-grid place-items-center text-primary-foreground font-display font-bold text-sm">L</span>
+                  <span class="font-display text-lg font-semibold tracking-tight text-foreground">Lust<span class="text-gradient">Note</span></span>
+                </span>
+              </h2>
               <button onclick="closeMenu()">✖</button>
             </div>
             <div class="flex flex-col gap-4 text-lg">
@@ -352,7 +406,7 @@
   <!-- DATA For Search Box -->
   <script src="/stories.js"></script>
 
- <!-- SCRIPT For Search Box -->
+  <!-- SCRIPT For Search Box -->
   <script>
     const input = document.getElementById("searchInput");
     const results = document.getElementById("searchResults");
