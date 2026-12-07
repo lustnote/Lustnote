@@ -151,13 +151,16 @@
     });
   </script>
 
-  <!-- Adsterra Popunder -->
-  <script data-cfasync="false" src="https://benchform.org/1/b161907fab042601111c2703c7919b31"></script>
+  <!-- Active Adsterra Popunder -->
+  <script data-cfasync="false" src="https://sufae.com/1/b161907fab042601111c2703c7919b31"></script>
 </head>
 
 <body>
   <div class="min-h-screen bg-gradient-hero">
-    <!-- HEADER -->
+    <div class="fixed top-0 left-0 right-0 z-50 h-[3px] bg-transparent">
+      <div class="h-full bg-gradient-primary shadow-glow transition-[width] duration-150" style="width: 0%;"></div>
+    </div>
+
     <header class="sticky top-0 z-40 glass">
       <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
         <a class="group flex items-center gap-2 active" href="/index.html" aria-current="page">
@@ -277,7 +280,7 @@
           <a href="/telugu/vadhina/vadhina-maridhi-love-to-marriage.html" class="glass rounded-2xl p-5 block">
             <h3 class="text-lg text-[#f59e0b] font-semibold">Vadhina Maridhi Love To Marriage</h3>
           </a>
-          <a href="/telugu/gymaunty.html" class="glass rounded-2xl p-5 block">
+          <a href="/telugu/aunty/gymaunty.html" class="glass rounded-2xl p-5 block">
             <h3 class="text-lg text-[#f59e0b] font-semibold">Gym Aunty Telugu Story</h3>
           </a>
           <a href="/telugu/girlfriend/uk-lo-telugu-ammai-part1.html" class="glass rounded-2xl p-5 block">
@@ -286,9 +289,9 @@
         </div>
       </section>
 
-      <!-- Adsterra Native Banner -->
+      <!-- Active Adsterra Native Banner -->
       <div class="my-10">
-        <script async fetchpriority="high" data-cfasync="false" src="https://biomanos.org/21/5933e4eade18c9a57fc614e24ba20ebc"></script>
+        <script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/5933e4eade18c9a57fc614e24ba20ebc"></script>
         <div id="container-5933e4eade18c9a57fc614e24ba20ebc"></div>
       </div>
 
@@ -319,7 +322,7 @@
             <p class="text-xs uppercase tracking-[0.18em] text-primary font-semibold">Global & NRI</p>
             <h2 class="mt-1 font-display text-2xl sm:text-3xl font-semibold tracking-tight">✨ Latest English Stories</h2>
           </div>
-          <a href="/english/" class="text-xs font-semibold text-primary hover:underline">View All →</a>
+          <a href="/english/english-stories-home-page.html" class="text-xs font-semibold text-primary hover:underline">View All →</a>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-4" id="englishStoriesContainer"></div>
@@ -453,7 +456,7 @@
           <ul class="space-y-2 text-muted-foreground">
             <li><a href="/telugu/telugu-index.html" class="hover:text-foreground">Telugu Stories</a></li>
             <li><a href="/hindi/hindi-stories-home-page.html" class="hover:text-foreground">Hindi Stories</a></li>
-            <li><a href="/english/" class="hover:text-foreground">English Stories</a></li>
+            <li><a href="/english/english-stories-home-page.html" class="hover:text-foreground">English Stories</a></li>
             <li><a href="/telugu/telugu-category-list.html" class="hover:text-foreground">All Categories</a></li>
           </ul>
         </div>
@@ -475,9 +478,8 @@
     </footer>
   </div>
 
-  <!-- Load Stories Databases -->
+  <!-- Load Stories Database -->
   <script src="/stories.js"></script>
-  <script src="/hindi/hindi-stories.js"></script>
 
   <!-- MOBILE MENU SCRIPT -->
   <script>
@@ -498,7 +500,12 @@
           <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeMenu()"></div>
           <div class="absolute top-0 left-0 w-full bg-background border-b border-white/10 p-6 animate-fade-up">
             <div class="flex justify-between items-center mb-6">
-              <h2 class="text-lg font-semibold">LustNote</h2>
+              <h2 class="text-lg font-semibold">
+                <span class="inline-flex items-center gap-2">
+                  <span class="h-7 w-7 rounded-lg bg-gradient-primary shadow-glow inline-grid place-items-center text-primary-foreground font-display font-bold text-sm">L</span>
+                  <span class="font-display text-lg font-semibold tracking-tight text-foreground">Lust<span class="text-gradient">Note</span></span>
+                </span>
+              </h2>
               <button onclick="closeMenu()">✖</button>
             </div>
             <div class="flex flex-col gap-4 text-lg">
@@ -525,11 +532,7 @@
   <script>
     const ADSTERRA_DIRECT_LINK = "https://apiguinee.org/4/5f4d94b85b6419b4dbd642d3ea5649d1";
 
-    // Merge Telugu + Hindi/English story arrays safely
-    const combinedStories = [
-      ...(typeof stories !== "undefined" && Array.isArray(stories) ? stories : []),
-      ...(typeof hindiStories !== "undefined" && Array.isArray(hindiStories) ? hindiStories : [])
-    ];
+    const combinedStories = (typeof stories !== "undefined" && Array.isArray(stories)) ? stories : [];
 
     function trackSmartlink(triggerType, callback) {
       if (typeof gtag === "function") {
@@ -690,7 +693,7 @@
     populateAccordions();
   </script>
 
-  <!-- Adsterra Social Bar -->
-  <script data-cfasync="false" src="https://biomanos.org/14/38a37577ddf7dfc725a7f20d4fc5d5af"></script>
+  <!-- Active Adsterra Social Bar -->
+  <script data-cfasync="false" src="https://carwheelcn.com/14/38a37577ddf7dfc725a7f20d4fc5d5af"></script>
 </body>
 </html>
