@@ -11,6 +11,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#111111">
   <meta name="author" content="LustNote">
 
   <meta property="og:type" content="website">
@@ -37,6 +38,7 @@
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="/updatedcss.css">
+  <script src="/seo.js"></script>
 
   <!-- PRIVACY POLICY SCHEMA -->
   <script type="application/ld+json">
@@ -46,7 +48,7 @@
     "name": "Privacy Policy – LustNote",
     "description": "Official Privacy Policy, Cookie Policy, and 18+ Terms for LustNote (lustnote.online).",
     "url": "https://lustnote.online/P&p.html",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-09",
     "publisher": {
       "@type": "Organization",
       "name": "LustNote",
@@ -69,10 +71,25 @@
       position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
       cursor: pointer; color: #aaa; display: none; font-size: 14px;
     }
+    #clearBtn:hover { color: white; }
     #searchResults { list-style: none; padding: 0; margin-top: 10px; }
     .result-item { background: #111827; padding: 12px; margin-bottom: 8px; border-radius: 12px; }
     .category-tag { font-size: 11px; color: #aaa; margin-top: 4px; }
   </style>
+
+  <script>
+    window.addEventListener("load", function () {
+      if (typeof gtag === "function") {
+        gtag('event', 'popunder_trigger', {
+          ad_network: 'adsterra',
+          page_path: window.location.pathname
+        });
+      }
+    });
+  </script>
+
+  <!-- Active Adsterra Popunder -->
+  <script data-cfasync="false" src="https://sufae.com/1/b161907fab042601111c2703c7919b31"></script>
 </head>
 
 <body>
@@ -102,7 +119,7 @@
     <main class="mx-auto max-w-4xl px-5 py-10 sm:py-14">
       <!-- SEARCH BOX -->
       <div class="search-box">
-        <input type="text" id="searchInput" placeholder="🔍 Search Telugu, Hindi & English stories..." />
+        <input type="text" id="searchInput" placeholder="🔍 Search Telugu, Hindi &amp; English stories..." />
         <span id="clearBtn">✖</span>
       </div>
       <ul id="searchResults"></ul>
@@ -120,8 +137,14 @@
         </p>
       </section>
 
+      <!-- Active Adsterra Native Banner -->
+      <div class="my-8">
+        <script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/5933e4eade18c9a57fc614e24ba20ebc"></script>
+        <div id="container-5933e4eade18c9a57fc614e24ba20ebc"></div>
+      </div>
+
       <!-- POLICY SECTIONS -->
-      <div class="mt-10 space-y-5">
+      <div class="mt-6 space-y-5">
         <!-- 1. Information We Collect -->
         <section class="glass rounded-2xl p-6 sm:p-7 border border-white/10">
           <h2 class="font-display text-lg sm:text-xl font-semibold text-foreground flex items-center gap-2.5">
@@ -178,6 +201,31 @@
           </p>
         </section>
       </div>
+
+      <!-- UPGRADED CONTACT US & STORY SUBMISSION SECTION (With Icons) -->
+      <section class="mt-10 glass rounded-2xl p-6 border border-primary/30 text-left">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-primary font-bold">
+              <i class="fa-solid fa-paper-plane"></i> LustNote Reader Desk
+            </span>
+            <h2 class="mt-1 font-display text-xl font-semibold text-foreground">Privacy / DMCA / Story Support ✉️</h2>
+            <p class="mt-1 text-xs text-muted-foreground leading-relaxed">
+              Have questions about privacy, takedowns, or story submissions on LustNote? Contact us directly.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <a href="https://t.me/lustnoteonline" target="_blank" rel="noopener"
+               class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow hover:scale-105 transition">
+              <i class="fa-brands fa-telegram text-sm"></i> Telegram DM
+            </a>
+            <a href="/contactus.html"
+               class="inline-flex items-center justify-center gap-2 rounded-xl border border-primary/40 bg-white/5 hover:bg-primary/20 px-4 py-2.5 text-xs font-bold text-primary transition">
+              <i class="fa-solid fa-envelope"></i> Contact Form →
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER WITH X & MAIL ICON BUTTONS -->
@@ -202,21 +250,27 @@
           <p class="text-xs uppercase tracking-wider text-foreground font-semibold mb-3">Legal &amp; Connect</p>
           <ul class="space-y-2 text-muted-foreground">
             <li><a href="/contactus.html" class="hover:text-foreground">Contact Us</a></li>
-            <li>
-              <div class="flex items-center gap-2.5 pt-1">
-                <a href="https://x.com/lustnoteonline" target="_blank" rel="noopener" aria-label="LustNote Official X"
-                   class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-secondary border border-white/10 text-foreground hover:bg-primary hover:text-primary-foreground transition">
-                  <i class="fa-brands fa-x-twitter text-sm"></i>
-                </a>
-                <a href="mailto:lustnoteofficial@gmail.com" aria-label="Email LustNote"
-                   class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-secondary border border-white/10 text-foreground hover:bg-primary hover:text-primary-foreground transition">
-                  <i class="fa-solid fa-envelope text-sm"></i>
-                </a>
-              </div>
-            </li>
             <li><a href="/P&p.html" class="hover:text-foreground">Privacy Policy</a></li>
             <li><a href="/about.html" class="hover:text-foreground">18+ Disclaimer</a></li>
           </ul>
+          <div class="mt-4 flex items-center gap-2.5">
+            <a href="https://t.me/lustnoteonline" target="_blank" rel="noopener" aria-label="Telegram"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-brands fa-telegram text-base"></i>
+            </a>
+            <a href="/contactus.html" aria-label="Email Contact"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-solid fa-envelope text-sm"></i>
+            </a>
+            <a href="https://x.com/lustnoteonline" target="_blank" rel="noopener" aria-label="LustNote Official X"
+               class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-secondary border border-white/10 text-foreground hover:bg-primary hover:text-primary-foreground transition">
+              <i class="fa-brands fa-x-twitter text-sm"></i>
+            </a>
+            <a href="mailto:lustnoteofficial@gmail.com" aria-label="Email LustNote"
+               class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-secondary border border-white/10 text-foreground hover:bg-primary hover:text-primary-foreground transition">
+              <i class="fa-solid fa-at text-sm"></i>
+            </a>
+          </div>
         </div>
       </div>
       <div class="border-t border-border py-5 text-center text-xs text-muted-foreground">© 2026 LustNote. Adults only · 18+</div>
@@ -226,5 +280,8 @@
   <!-- Master Search Database & Engine -->
   <script src="/stories.js"></script>
   <script src="/app.js"></script>
+
+  <!-- Active Adsterra Social Bar -->
+  <script data-cfasync="false" src="https://carwheelcn.com/14/38a37577ddf7dfc725a7f20d4fc5d5af"></script>
 </body>
 </html>
