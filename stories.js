@@ -9,7 +9,6 @@ const stories = [
     language: "telugu",
     date: "2025-12-16"
   },
-  
   {
     id: 2,
     title: "nenu na girl friend part 1",
@@ -20,7 +19,6 @@ const stories = [
     language: "telugu",
     date: "2025-12-17"
   },
-  
   {
     id: 3,
     title: "nenu na girl friend part 2",
@@ -31,7 +29,6 @@ const stories = [
     language: "telugu",
     date: "2025-12-20"
   },
-  
   {
     id: 4,
     title: "sruthi akka tho sankrathi",
@@ -62,7 +59,6 @@ const stories = [
     language: "telugu",
     date: "2026-03-22"
   },
-  
   {
     id: 7,
     title: "vineetha girl friend tho having fun",
@@ -73,7 +69,6 @@ const stories = [
     language: "telugu",
     date: "2026-03-22"
   },
-  
   {
     id: 8,
     title: "telugu aunty categories",
@@ -84,7 +79,6 @@ const stories = [
     language: "telugu",
     date: "2026-03-22"
   },
-  
   {
     id: 9,
     title: "friend valla mummy tho sex",
@@ -95,7 +89,6 @@ const stories = [
     language: "telugu",
     date: "2026-03-30"
   },
-  
   {
     id: 10,
     title: "US velina bava intlo unde akka tho dengulata",
@@ -106,7 +99,6 @@ const stories = [
     language: "telugu",
     date: "2026-04-05"
   },
-  
   {
     id: 11,
     title: "vadhina tho naa tholi anubhavam",
@@ -117,7 +109,6 @@ const stories = [
     language: "telugu",
     date: "2026-04-09"
   },
-  
   {
     id: 12,
     title: "telugu vadhina categories",
@@ -138,7 +129,6 @@ const stories = [
     language: "telugu",
     date: "2026-04-10"
   },
-  
   {
     id: 14,
     title: "Panimanishi tho na life story part 1",
@@ -149,7 +139,6 @@ const stories = [
     language: "telugu",
     date: "2026-04-11"
   },
-  
   {
     id: 15,
     title: "Panimanishi tho na life story part 2",
@@ -190,7 +179,6 @@ const stories = [
     language: "hindi",
     date: "2026-04-15"
   },
-  
   {
     id: 19,
     title: "Train lo meet aina strangers aunty tho sex chesa.",
@@ -201,12 +189,11 @@ const stories = [
     language: "telugu",
     date: "2026-04-15"
   },
-  
   {
     id: 20,
     title: "Swathi Vadhina Puku Lo swargam Part 1.",
     desc: "Adiripoye figure vadina tho kalsi unexpected ga ela oka night spend chesano. Tanani ela dengi sukapettano rastunna chadivi enjoy cheyyandi.",
-    link: "/telugu/swathi-vadhina-telugu-story-part1.html",
+    link: "/telugu/vadhina/swathi-vadhina-telugu-story-part1.html",
     category: "vadhina",
     tags: ["vadhina maridhi", "pakkinti vadhina", "relatives vadhina"],
     language: "telugu",
@@ -296,7 +283,7 @@ const stories = [
     id: 29,
     title: "vadhina Ni Secret Ga Dengi Kadupu Chesa",
     desc: "Ee Telugu Kama katha actual ga ma friend vadi vadinato chesina story. Vadu nato share chesinapudu first nammaledu kani tarvata real ga chusanu apudu namanu.",
-    link: "/telugu/vadhina/vadhinani-secret-ga-dengi-kadupu-chesa.html.html",
+    link: "/telugu/vadhina/vadhinani-secret-ga-dengi-kadupu-chesa.html",
     category: "vadhina",
     tags: ["vadhina maridhi", "relatives vadhina", "pakkinti vadhina"],
     language: "telugu",
@@ -306,7 +293,7 @@ const stories = [
     id: 30,
     title: "Doctor aunty tho na call boy experience.",
     desc: "Na 1st client ne ela meet ayya. Thana tho ela sex chesano, inka thana dwara inko client ela set ayyaru ani ee story lo meetho share chestanu.",
-    link: "/telugu/telugu-doctor-aunty-tho-call-boy-experience.html",
+    link: "/telugu/aunty/telugu-doctor-aunty-tho-call-boy-experience.html",
     category: "aunty",
     tags: ["aunty", "pakkinti aunty", "relative aunty"],
     language: "telugu",
@@ -552,8 +539,7 @@ const stories = [
     language: "telugu",
     date: "2026-08-10"
   },
-
-    {
+  {
     id: 55,
     title: "Pinni inka thana friend Teju tho secret dengulata – Part 1",
     desc: "Village lo unna Latha pinni inka thana college friend Teju (Akhila) tho Naveen chesina secret romance & hardcore experience Part 1.",
@@ -562,9 +548,8 @@ const stories = [
     tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "relative", "threesome"],
     language: "telugu",
     date: "2026-12-03"
-    },
-
-    {
+  },
+  {
     id: 56,
     title: "Pinni inka thana friend Akhila tho sexplay – Part 2",
     desc: "Teju nijamaina peru Akhila ani telisaka start ayina park romance, vodka night foreplay, inka Vijayawada hotel room lo jarigina wild climax Part 2.",
@@ -573,21 +558,9 @@ const stories = [
     tags: ["pinni koduku", "koduku pinni", "pakkinti pinni", "relative", "threesome"],
     language: "telugu",
     date: "2026-12-03"
-    },
-
-    {
-    id: 57,
-    title: "Ye dosti hum nahi todenge-1",
-    desc: "Ye kahani meri aur meri best friend Chikoo ki hai.",
-    link: "/hindi/hindi-story1.html",
-    category: "dosth",
-    tags: ["dosth", "hindi", "friend"],
-    language: "hindi",
-    date: "2025-12-22"
   },
-  
   {
-    id: 58,
+    id: 57,
     title: "Saale Di Unsatisfied Wife – Ramneek Ki Secret Chudai",
     desc: "Sangroor ke Jaspreet aur uske saale ki nayi dulhan Ramneek ki secret chat, Patiala salwar romance aur 2 ghante ki hardcore chudai.",
     link: "/hindi/bhabhi/saale-di-unsatisfied-wife.html",
@@ -596,42 +569,38 @@ const stories = [
     language: "hindi",
     date: "2026-12-03"
   },
-
   {
-    id:59,
+    id: 58,
     title: "When the Paying Guest Became More Than a Tenant to My Restless Aunt",
     desc: "Alone in her Pune flat while her husband works in Dubai, 38-year-old Aunt Sneha finds her nights growing unbearable after her 22-year-old paying guest Arnav moves in...",
     link: "/english/aunty/paying-guest-aunt.html",
-    category: "Aunty",
-    language: "english",
+    category: "aunty",
     tags: ["aunty", "mature", "affair", "english"],
+    language: "english",
     date: "2026-12-04"
   },
-
   {
-    id:60,
+    id: 59,
     title: "Friend’s Hot Mom Gets Fully Satisfied",
     desc: "When his friend Vicky leaves town for college and both houses fall empty, 25-year-old Rahul discovers a bold, unexpected side to his neighbor Shobha Auntie...",
     link: "/english/aunty/friends-hot-mom.html",
-    category: "Aunty",
-    language: "english",
+    category: "aunty",
     tags: ["aunty", "neighbor", "mature", "english"],
-    date: "2026-12-04",
+    language: "english",
+    date: "2026-12-04"
   },
-
+  {
+    id: 60,
+    title: "Dost Ki Biwi Ko Patta Ke Choda – Part 1",
+    desc: "Bangalore mein dost Deepak ki khoobsurat biwi Kirti ke saath flat shifting, late-night romance aur secret chudai ki Hindi Bhabhi kahani.",
+    link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part1.html",
+    category: "bhabhi",
+    tags: ["bhabhi", "hindi", "punjabi", "friends wife"],
+    language: "hindi",
+    date: "2026-12-04"
+  },
   {
     id: 61,
-  title: "Dost Ki Biwi Ko Patta Ke Choda – Part 1",
-  link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part1.html",
-  category: "bhabhi",
-  language: "hindi",
-  tags: ["bhabhi", "hindi", "punjabi", "friends wife"],
-  desc: "Bangalore mein dost Deepak ki khoobsurat biwi Kirti ke saath flat shifting, late-night romance aur secret chudai ki Hindi Bhabhi kahani.",
-  date: "2026-12-04"
-},
-
-    {
-    id: 62,
     title: "Dost Ki Biwi Ko Patta Ke Choda – Part 2",
     desc: "Naye flat mein Kirti ke saath wild kissing, Deepak ke ghar lautne ke baad late-night chat aur agle din bedroom mein full climax ki Hindi Bhabhi sex story.",
     link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part2.html",
@@ -639,10 +608,9 @@ const stories = [
     tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
     language: "hindi",
     date: "2026-12-05"
-    },
-  
-    {
-    id: 63,
+  },
+  {
+    id: 62,
     title: "Dost Ki Biwi Ko Patta Ke Choda – Part 3",
     desc: "Bengaluru flat mein Kirti aur Ankur ki rozana mulaqatein aur Deepak ki house party ke baad late-night twist ki Hindi Bhabhi sex story.",
     link: "/hindi/bhabhi/dost-ki-biwi-ko-patta-ke-choda-part3.html",
@@ -650,31 +618,25 @@ const stories = [
     tags: ["bhabhi", "hindi bhabhi", "friends wife", "bhabhi devar", "desi bhabhi"],
     language: "hindi",
     date: "2026-12-05"
-    },
-
-    {
-    id: 64,
+  },
+  {
+    id: 63,
     title: "Office Overtime with the New Lady Manager Who Looked at Me Differently",
     desc: "My name is Pardhu Solanki. I am twenty-six years old and work as a senior executive in the brand strategy team in Pune—until late-night overtime inside our new Head of Brand Strategy’s glass cabin changed everything.",
     link: "/english/office/overtime-with-lady-manager.html",
-    language: "english",
+    tags: ["office", "aunty"],
     category: "office",
-    tag: ["office", "aunty"],
+    language: "english",
     date: "2026-12-05"
-    },
-
-    {
-    id: 65,
+  },
+  {
+    id: 64,
     title: "Sruthi Vadhina Intiki Pilichi Dengichukundi – Part 2 | Telugu Latest Vadhina Maridhi Sex Stories 2026",
     desc: "First part ki continuation — Sruthi vadhina cheppina real reason & 2 days flat lo jarigina full Telugu Vadhina Maridhi story Part 2.",
     link: "/telugu/vadhina/sruthi-vadhina-intiki-pilichi-dengichukundi-part2.html",
-    language: "Telugu",
-    category: "Vadhina",
-    tag: ["vadhina", "relatives vadhina"],
+    tags: ["vadhina", "relatives vadhina"],
+    category: "vadhina",
+    language: "telugu",
     date: "2026-12-06"
   }
-  
-  
-  
-  
 ];
