@@ -8,7 +8,10 @@
 
   <meta name="description" content="This story may have moved to a new URL. Explore trending English, Hindi, and Telugu romantic fiction on LustNote.">
   <meta name="keywords" content="LustNote, English stories, Telugu stories, Hindi stories">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#111111">
   <meta name="author" content="LustNote">
 
   <!-- Auto-fix old /Lustnote/ URLs and known 404 paths immediately -->
@@ -84,6 +87,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600&display=swap">
   <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="/updatedcss.css">
 
@@ -136,7 +140,7 @@
     <main class="mx-auto max-w-3xl px-5 py-10 sm:py-16">
       <!-- SEARCH BOX -->
       <div class="search-box">
-        <input type="text" id="searchInput" placeholder="🔍 Search English, Hindi & Telugu stories..." />
+        <input type="text" id="searchInput" placeholder="🔍 Search English, Hindi &amp; Telugu stories..." />
         <span id="clearBtn">✖</span>
       </div>
 
@@ -200,6 +204,31 @@
         <script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/5933e4eade18c9a57fc614e24ba20ebc"></script>
         <div id="container-5933e4eade18c9a57fc614e24ba20ebc"></div>
       </div>
+
+      <!-- UPGRADED CONTACT US & STORY SUBMISSION SECTION (With Icons) -->
+      <section class="mt-8 glass rounded-2xl p-6 border border-primary/30 text-left">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-primary font-bold">
+              <i class="fa-solid fa-paper-plane"></i> LustNote Reader Desk
+            </span>
+            <h2 class="mt-1 font-display text-xl font-semibold text-foreground">Can't Find a Story? Contact Us ✉️</h2>
+            <p class="mt-1 text-xs text-muted-foreground leading-relaxed">
+              Looking for a specific story or want to submit your own on LustNote? Reach out directly.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <a href="https://t.me/lustnoteonline" target="_blank" rel="noopener"
+               class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-primary px-4 py-2.5 text-xs font-bold text-primary-foreground shadow-glow hover:scale-105 transition">
+              <i class="fa-brands fa-telegram text-sm"></i> Telegram DM
+            </a>
+            <a href="/contactus.html"
+               class="inline-flex items-center justify-center gap-2 rounded-xl border border-primary/40 bg-white/5 hover:bg-primary/20 px-4 py-2.5 text-xs font-bold text-primary transition">
+              <i class="fa-solid fa-envelope"></i> Contact Form →
+            </a>
+          </div>
+        </div>
+      </section>
 
       <section class="mt-10">
         <div class="flex items-end justify-between mb-5">
@@ -321,6 +350,7 @@
       </section>
     </main>
 
+    <!-- FOOTER WITH SOCIAL & CONTACT ICONS -->
     <footer class="border-t border-border mt-20">
       <div class="mx-auto max-w-6xl px-5 py-10 grid sm:grid-cols-3 gap-8 text-sm">
         <div>
@@ -342,13 +372,30 @@
         </div>
 
         <div>
-          <p class="text-xs uppercase tracking-wider text-foreground font-semibold mb-3">Legal</p>
+          <p class="text-xs uppercase tracking-wider text-foreground font-semibold mb-3">Legal &amp; Connect</p>
           <ul class="space-y-2 text-muted-foreground">
             <li><a href="/contactus.html" class="hover:text-foreground">Contact Us</a></li>
             <li><a href="/P&p.html" class="hover:text-foreground">Privacy Policy</a></li>
-            <li><a href="/l-terms.html" class="hover:text-foreground">Terms</a></li>
-            <li><a href="/l-terms.html" class="hover:text-foreground">18+ Disclaimer</a></li>
+            <li><a href="/l-terms.html" class="hover:text-foreground">Terms &amp; 18+ Disclaimer</a></li>
           </ul>
+          <div class="mt-4 flex items-center gap-2.5">
+            <a href="https://t.me/lustnoteonline" target="_blank" rel="noopener" aria-label="Telegram"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-brands fa-telegram text-base"></i>
+            </a>
+            <a href="/contactus.html" aria-label="Email Contact"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-solid fa-envelope text-sm"></i>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-brands fa-instagram text-base"></i>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X Twitter"
+               class="h-9 w-9 rounded-xl bg-secondary hover:bg-primary/20 hover:text-primary border border-white/10 grid place-items-center text-foreground transition">
+              <i class="fa-brands fa-x-twitter text-sm"></i>
+            </a>
+          </div>
         </div>
       </div>
 
