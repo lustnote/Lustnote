@@ -638,5 +638,26 @@ const stories = [
     category: "vadhina",
     language: "telugu",
     date: "2026-12-06"
+  },
+    {
+    id: 65,
+    title: "An Unusual Late-Night Visit Next Door",
+    desc: "Mike and his 39-year-old wife Kathy have always treated their 22-year-old neighbor Jack like family—until a 1:30 AM knock on their sliding glass door turns a quiet night into an unforgettable confession.",
+    link: "/english/wife/wife-unusual-first-time.html",
+    tags: ["wife", "neighbor", "late night", "english"],
+    category: "wife",
+    language: "english",
+    date: "2026-12-11"
+  },
+  {
+    id: 66,
+    title: "Accidents Happen!",
+    desc: "A brother and sister make a discovery.",
+    link: "/english/bro-sis/accidents-happen.html",
+    tags: ["bro-sis", "discovery", "english"],
+    category: "bro-sis",
+    language: "english",
+    date: "2026-12-11"
   }
+  
 ];
