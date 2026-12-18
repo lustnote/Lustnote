@@ -658,6 +658,17 @@ const stories = [
     category: "bro-sis",
     language: "english",
     date: "2026-12-11"
+  },
+
+  {
+    id: 67,
+    title: "Jyosthna Madam Tho Ala Jolly Ga",
+    desc: "Farewell lo enjoy chesthu madam kosam cabin ki velthe. Akkada madam porn choosthu unte nenu ela romance chesanu anedi ee katha lo rasa.",
+    link: "/telugu/office/joshna-madam-tho-jolly-ga.html",
+    tags: ["office", "madam", "college"],
+    category: "office",
+    language: "telugu",
+    date: "2026-12-18"
   }
   
 ];
